@@ -203,7 +203,8 @@ Raw CSV Files      →       Cleaned CSV Files      →      Insights
 ## 📸 Dashboard Screenshots
 
 ### Page 1: Executive Overview
-*[WhatsApp-CRM-Campaign-Analytics/Screenshots/overview.png]*
+![Bank Credit & Debit Dashboard](WhatsApp-CRM-Campaign-Analytics/Screenshots/overview.png)
+
 
 **Highlights:**
 - Total campaigns: 15
