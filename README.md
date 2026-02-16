@@ -212,7 +212,7 @@ Raw CSV Files      →       Cleaned CSV Files      →      Insights
 - Conversion rate: 3.18%
 
 ### Page 2: Funnel Analysis
-*[Conversion funnel chart, drop-off analysis, stage-wise metrics]*
+*![whatsapp-crm][Conversion funnel chart, drop-off analysis, stage-wise metrics]*
 
 **Highlights:**
 - 98% delivery rate
